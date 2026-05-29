@@ -321,7 +321,7 @@ const CATS = [
   { icon: "🖥️", label: "Electronics", bg: "#e6f0ff" },
   { icon: "🍳", label: "Home & Kitchen", bg: "#e6f9f0" },
   { icon: "🍔", label: "Food",        bg: "#fff3e0" },
-  { icon: "⋯",  label: "More",        bg: "#f3f4f6" },
+  { icon: "⋯....",  label: "More",        bg: "#f3f4f6" },
 ];
 
 const FEATURED = [
